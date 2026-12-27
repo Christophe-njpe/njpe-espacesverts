@@ -602,9 +602,13 @@ if(location.hash in ARRIVEES||location.hash==="#mentions"){
 const titre=document.querySelector(".hero h1"),bar=()=>$("top").classList.toggle("on",titre.getBoundingClientRect().top<$("top").offsetHeight+24);
 addEventListener("scroll",bar,{passive:true});bar();
 
+/* Les effets (brume et maquette 3D) demandent une vraie carte graphique. Sans elle, la page se figerait plusieurs secondes :
+   les images fixes restent. C'est aussi le cas du robot de Google, qui lit la page sur un écran très haut (plus de 4000 px). */
+const fluide=(()=>{try{return!navigator.connection?.saveData&&innerHeight<4000&&!!document.createElement("canvas").getContext("webgl2",{failIfMajorPerformanceCaveat:true})}catch{return false}})();
+
 /* L'accueil vivant, une fois la page affichée */
 addEventListener("load",()=>{
-  if(matchMedia("(prefers-reduced-motion:reduce)").matches||navigator.connection?.saveData)return;
+  if(!fluide||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
   setTimeout(()=>import("./accueil.js").then(m=>m.animer(document.querySelector("#hero img"),$("hero"))).catch(e=>console.warn("Accueil animé indisponible",e)),300);
 });
 
@@ -665,15 +669,14 @@ const surImage=(e,p)=>{
 acts.forEach(b=>{dire(b,false);b.addEventListener("click",()=>{joue=true;m3?.regler(b.dataset.k,!lire(b))})});
 $("friche").addEventListener("click",()=>{joue=true;acts.forEach(b=>m3?.regler(b.dataset.k,false))});
 $("gauche").addEventListener("click",()=>m3?.tourner(-.4));$("droite").addEventListener("click",()=>m3?.tourner(.4));
-const relief=()=>{try{return!navigator.connection?.saveData&&!!document.createElement("canvas").getContext("webgl2")}catch{return false}};
-let film=!calme&&relief();
+let film=!calme&&fluide;
 if(film){maq.classList.add("film");$("dit").textContent=DITS[0][1]}
 const sans=()=>{film=false;maq.classList.remove("film");maq.classList.add("sans3d")};
 const suivre=vite=>{if(m3&&film)m3.film((scrollY-maq.offsetTop)/(maq.offsetHeight-innerHeight),vite)};
 addEventListener("scroll",()=>suivre(),{passive:true});
 const pres=new IntersectionObserver(async e=>{
   if(!e.some(x=>x.isIntersecting))return;pres.disconnect();
-  if(!film&&!relief())return sans();
+  if(!fluide)return sans();
   try{
     const{creer}=await import("./maquette.js");
     m3=await creer($("toile"),{anime:!calme,film,surImage});
