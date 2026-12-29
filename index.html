@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Entreprise d’espaces verts en Guyane, Cayenne à Kourou | NJPE</title>
-<meta name="description" content="NJPE, entreprise d’espaces verts en Guyane : entretien de jardins, débroussaillage, taille de haies, élagage et abattage, de Cayenne à Kourou. Devis gratuit.">
+<title>Jardinier et entreprise d’espaces verts en Guyane | NJPE</title>
+<meta name="description" content="Jardinier en Guyane, de Cayenne à Kourou : entretien de jardins et d’espaces verts, débroussaillage, taille de haies, élagage, abattage. Devis gratuit.">
 <link rel="canonical" href="https://njpe-espacesverts.fr/">
 <link rel="apple-touch-icon" href="icone-180.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="NJPE Espaces Verts">
-<meta property="og:title" content="NJPE, entreprise d’espaces verts en Guyane">
-<meta property="og:description" content="NJPE, entreprise d’espaces verts en Guyane : entretien de jardins, débroussaillage, taille de haies, élagage et abattage, de Cayenne à Kourou. Devis gratuit.">
+<meta property="og:title" content="NJPE, jardinier et entreprise d’espaces verts en Guyane">
+<meta property="og:description" content="Jardinier en Guyane, de Cayenne à Kourou : entretien de jardins et d’espaces verts, débroussaillage, taille de haies, élagage, abattage. Devis gratuit.">
 <meta property="og:url" content="https://njpe-espacesverts.fr/">
 <meta property="og:image" content="https://njpe-espacesverts.fr/images/partage.jpg">
 <meta property="og:image:width" content="1200">
@@ -159,6 +159,7 @@ dd{color:var(--soft)}
 .towns{display:flex;flex-wrap:wrap;gap:4px clamp(20px,3.4vw,52px);margin-top:40px}
 .towns a{display:inline-block;padding:10px 0;text-decoration:none;font-size:clamp(23px,4.1vw,56px);color:var(--deep);background:linear-gradient(var(--red),var(--red)) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .35s}
 .towns a:hover,.towns a:focus-visible{background-size:100% 2px}
+.villes{max-width:46em;margin-top:34px;color:var(--soft);font-size:18px}.villes a{color:var(--ink);font-weight:600}.villes a:hover{color:var(--red)}
 
 /* Devis : à gauche les questions, à droite la lettre qui s'écrit */
 .faq .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px clamp(44px,7vw,120px)}
@@ -223,7 +224,10 @@ textarea.f{display:block;min-height:108px;resize:vertical}
 .legal .in>div{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;padding-block:28px;border-top:1px solid var(--rule)}
 summary{cursor:pointer;padding:10px 0;font-weight:500;width:max-content}
 details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6px}
-.metiers{display:flex;flex-wrap:wrap;gap:4px 28px}.metiers a{display:inline-block;padding:10px 0}
+.pages{flex:1 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(36px,6vw,104px);margin-top:16px}
+.pages h3{padding-bottom:12px;border-bottom:1px solid var(--rule);font-size:20px;font-weight:600;line-height:1.35}
+.pages ul{margin-top:10px;columns:2;column-gap:32px}.pages li{break-inside:avoid}
+.pages a{display:inline-block;padding:7px 0;color:var(--mist);text-decoration:none}.pages a:hover{color:#fff;text-decoration:underline}
 #dock{display:none}
 
 @media(max-width:1020px){
@@ -236,7 +240,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
  .top nav a{padding:15px 0;border-bottom:1px solid var(--rule);font-size:19px}
  .plan{min-height:860px}#scene{inset:190px 0 170px 4%}
  .lettre{position:static}.poste{gap:48px}
- .rest,.intro,.poste,.faq .in,.mat .in,.cols{grid-template-columns:minmax(0,1fr)}
+ .rest,.intro,.poste,.faq .in,.mat .in,.cols,.pages{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:760px){
  :root{--fil:10px}
@@ -264,6 +268,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
  .film .long,.film .act small{display:none}.film .court{display:inline}
  .main3{grid-template-columns:minmax(0,1fr);gap:52px}
  .rest dl div{grid-template-columns:minmax(0,1fr)}
+ .pages ul{columns:1}
  .wide{min-height:560px}
  #dock{position:fixed;z-index:30;left:0;right:0;bottom:0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);background:#fff}
  #dock .btn{min-height:64px;border:0}
@@ -273,7 +278,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"NJPE Espaces Verts","url":"https://njpe-espacesverts.fr/","image":"https://njpe-espacesverts.fr/images/partage.jpg","telephone":"+594694299244","email":"njpe.espacesverts@gmail.com","address":{"@type":"PostalAddress","streetAddress":"9 rue Pana Coco, Cogneau Larivot","postalCode":"97351","addressLocality":"Matoury","addressRegion":"Guyane","addressCountry":"GF"},"areaServed":[{"@type":"City","name":"Cayenne"},{"@type":"City","name":"Rémire-Montjoly"},{"@type":"City","name":"Matoury"},{"@type":"City","name":"Macouria"},{"@type":"City","name":"Montsinéry-Tonnegrande"},{"@type":"City","name":"Roura"},{"@type":"City","name":"Kourou"}],"knowsLanguage":["fr","gcr","pt","en","nl"],"paymentAccepted":"Espèces, virement, carte bancaire","sameAs":["https://www.instagram.com/njpeespaces/"],"@id":"https://njpe-espacesverts.fr/#entreprise","description":"NJPE, entreprise d’espaces verts en Guyane : entretien de jardins, débroussaillage, taille de haies, élagage et abattage, de Cayenne à Kourou. Devis gratuit.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Espaces verts","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Entretien d’espaces verts","url":"https://njpe-espacesverts.fr/entretien-espaces-verts-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Débroussaillage","url":"https://njpe-espacesverts.fr/debroussaillage-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Taille de haies","url":"https://njpe-espacesverts.fr/taille-de-haies-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Élagage et abattage d’arbres","url":"https://njpe-espacesverts.fr/elagage-abattage-guyane.html"}}]}}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"NJPE Espaces Verts","url":"https://njpe-espacesverts.fr/","image":"https://njpe-espacesverts.fr/images/partage.jpg","telephone":"+594694299244","email":"njpe.espacesverts@gmail.com","address":{"@type":"PostalAddress","streetAddress":"9 rue Pana Coco, Cogneau Larivot","postalCode":"97351","addressLocality":"Matoury","addressRegion":"Guyane","addressCountry":"GF"},"areaServed":[{"@type":"City","name":"Cayenne"},{"@type":"City","name":"Rémire-Montjoly"},{"@type":"City","name":"Matoury"},{"@type":"City","name":"Macouria"},{"@type":"City","name":"Montsinéry-Tonnegrande"},{"@type":"City","name":"Roura"},{"@type":"City","name":"Kourou"}],"knowsLanguage":["fr","gcr","pt","en","nl"],"paymentAccepted":"Espèces, virement, carte bancaire","sameAs":["https://www.instagram.com/njpeespaces/"],"@id":"https://njpe-espacesverts.fr/#entreprise","description":"Jardinier en Guyane, de Cayenne à Kourou : entretien de jardins et d’espaces verts, débroussaillage, taille de haies, élagage, abattage. Devis gratuit.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Jardinage et espaces verts","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Entretien d’espaces verts","url":"https://njpe-espacesverts.fr/entretien-espaces-verts-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Débroussaillage","url":"https://njpe-espacesverts.fr/debroussaillage-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Taille de haies","url":"https://njpe-espacesverts.fr/taille-de-haies-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Élagage et abattage d’arbres","url":"https://njpe-espacesverts.fr/elagage-abattage-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Élagage de cocotiers et de palmiers","url":"https://njpe-espacesverts.fr/elagage-cocotiers-palmiers-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Nettoyage de terrain et de jardin","url":"https://njpe-espacesverts.fr/nettoyage-terrain-guyane.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Désherbage sans produit","url":"https://njpe-espacesverts.fr/desherbage-guyane.html"}}]},"alternateName":"NJPE"}
 </script>
 </head>
 <body>
@@ -311,7 +316,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
   <div class="in">
     <h1>Des espaces verts tirés au cordeau, de&nbsp;Cayenne à&nbsp;Kourou</h1>
     <div class="txt">
-      <p>Entreprise d’espaces verts en Guyane : débroussaillage, taille de haies, abattage, en une fois ou en entretien régulier, pour les communes, les entreprises, les agences et les particuliers.</p>
+      <p>Votre jardinier en Guyane : débroussaillage, taille de haies, élagage, abattage et entretien d’espaces verts, en une fois ou toute l’année, pour les communes, les entreprises, les agences et les particuliers.</p>
       <div class="row">
         <a class="btn wa" href="https://wa.me/594694299244" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Écrire sur WhatsApp</a>
         <a class="btn pale" href="#devis">Préparer ma demande</a>
@@ -364,10 +369,10 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
       <h3>Et tout ce qui va avec</h3>
       <dl>
         <div><dt><a href="elagage-abattage-guyane.html">Élagage</a></dt><dd>Alléger une ramure, dégager un toit, une vue ou un passage.</dd></div>
-        <div><dt><a href="elagage-abattage-guyane.html">Palmiers et cocotiers</a></dt><dd>Retirer les palmes sèches et les noix avant qu’elles ne tombent.</dd></div>
-        <div><dt>Désherbage</dt><dd>À la houe et à la pioche, sans aucun produit, dans les allées, les bordures et les massifs.</dd></div>
+        <div><dt><a href="elagage-cocotiers-palmiers-guyane.html">Palmiers et cocotiers</a></dt><dd>Retirer les palmes sèches et les noix avant qu’elles ne tombent.</dd></div>
+        <div><dt><a href="desherbage-guyane.html">Désherbage</a></dt><dd>À la houe et à la pioche, sans aucun produit, dans les allées, les bordures et les massifs.</dd></div>
         <div><dt>Plantation</dt><dd>Haies, arbustes et arbres mis en place dans votre jardin.</dd></div>
-        <div><dt>Évacuation des déchets verts</dt><dd>Branches, palmes et herbes coupées repartent avec nous si vous le souhaitez.</dd></div>
+        <div><dt><a href="nettoyage-terrain-guyane.html">Nettoyage et évacuation des déchets verts</a></dt><dd>Branches, palmes et herbes coupées repartent avec nous si vous le souhaitez.</dd></div>
       </dl>
     </div>
   </div>
@@ -419,6 +424,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
     <h2>Basés à Matoury, nous venons jusqu’à vous</h2>
     <p class="lead">Jardin, terrain ou site public : choisissez votre commune pour commencer votre demande.</p>
     <ul class="towns big" id="towns"></ul>
+    <p class="villes">Votre jardinier, commune par commune : <a href="jardinier-cayenne.html">Cayenne</a>, <a href="jardinier-remire-montjoly.html">Rémire-Montjoly</a>, <a href="jardinier-matoury.html">Matoury</a>, <a href="jardinier-macouria-montsinery-roura.html">Macouria, Montsinéry et Roura</a> et <a href="jardinier-kourou.html">Kourou</a>.</p>
   </div>
 </section>
 
@@ -473,10 +479,11 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
     <h2>Avant de nous écrire</h2>
     <dl>
       <div><dt>Le devis est-il payant ?</dt><dd>Non. Il est gratuit, et nous le faisons après une visite sur place.</dd></div>
-      <div><dt>Pourquoi n’y a-t-il pas de prix sur le site ?</dt><dd>Parce que deux terrains de même taille peuvent demander un travail très différent. Le prix dépend de la surface, de la végétation, de l’accès et des déchets à évacuer.</dd></div>
+      <div><dt>Combien coûte un jardinier en Guyane ?</dt><dd>Cela dépend de la surface, de la végétation, de l’accès et des déchets à évacuer. Deux terrains de même taille peuvent demander un travail très différent, c’est pourquoi le site n’affiche pas de prix.</dd></div>
+      <div><dt>Êtes-vous jardinier ou paysagiste ?</dt><dd>Jardinier. Un paysagiste dessine et aménage un jardin. Nous, nous l’entretenons : débroussaillage, haies, arbres, désherbage et plantation.</dd></div>
       <div><dt>Un arbre est tombé, pouvez-vous venir vite ?</dt><dd>Oui, selon nos disponibilités. Appelez le <a href="tel:+594694299244">0694 29 92 44</a> ou envoyez une photo sur WhatsApp. Si une ligne électrique est touchée, n’approchez pas et prévenez d’abord les secours.</dd></div>
       <div><dt>Comment puis-je payer ?</dt><dd>En espèces, par virement ou par carte bancaire. Nous n’acceptons pas les chèques cadeaux.</dd></div>
-      <div><dt>La tonte fait-elle partie de l’entretien régulier ?</dt><dd>Pas encore. Nous débroussaillons les herbes hautes, taillons les haies, désherbons et évacuons les déchets verts.</dd></div>
+      <div><dt>Faites-vous la tonte de pelouse ?</dt><dd>Pas encore. En revanche, quand l’herbe est trop haute pour une tondeuse, nous la coupons à la débroussailleuse et nous pouvons l’emporter.</dd></div>
     </dl>
   </div>
 </section>
@@ -494,7 +501,7 @@ details div{display:grid;gap:12px;max-width:54em;color:var(--mist);padding-top:6
   </div>
   <div class="legal"><div class="in"><div>
     <a class="logo" href="#accueil" aria-label="Retour en haut de page"><svg viewBox="0 0 330 92" aria-hidden="true"><use href="#logo"/></svg></a>
-    <nav class="metiers" aria-label="Nos métiers"><a href="entretien-espaces-verts-guyane.html">Entretien d’espaces verts</a><a href="debroussaillage-guyane.html">Débroussaillage</a><a href="taille-de-haies-guyane.html">Taille de haies</a><a href="elagage-abattage-guyane.html">Élagage et abattage</a></nav>
+    <nav class="pages" aria-label="Toutes les pages"><div><h3>Nos métiers</h3><ul><li><a href="entretien-espaces-verts-guyane.html">Entretien d’espaces verts</a></li><li><a href="debroussaillage-guyane.html">Débroussaillage</a></li><li><a href="taille-de-haies-guyane.html">Taille de haies</a></li><li><a href="elagage-abattage-guyane.html">Élagage et abattage</a></li><li><a href="elagage-cocotiers-palmiers-guyane.html">Cocotiers et palmiers</a></li><li><a href="nettoyage-terrain-guyane.html">Nettoyage de terrain</a></li><li><a href="desherbage-guyane.html">Désherbage sans produit</a></li></ul></div><div><h3>Votre commune</h3><ul><li><a href="jardinier-cayenne.html">Jardinier à Cayenne</a></li><li><a href="jardinier-remire-montjoly.html">Jardinier à Rémire-Montjoly</a></li><li><a href="jardinier-matoury.html">Jardinier à Matoury</a></li><li><a href="jardinier-macouria-montsinery-roura.html">Jardinier à Macouria, Montsinéry et Roura</a></li><li><a href="jardinier-kourou.html">Jardinier à Kourou</a></li></ul></div></nav>
     <details id="mentions"><summary>Mentions légales</summary><div>
       <p>Site édité par Christophe AMIEMBA, entrepreneur individuel (EI), sous le nom commercial NJPE Espaces Verts. Siège : 9 rue Pana Coco, Cogneau Larivot, 97351 Matoury. SIRET 991 159 443 00019. Téléphone : 0694 29 92 44. E-mail : njpe.espacesverts@gmail.com. Directeur de la publication : Christophe AMIEMBA.</p>
       <p>Images : les vues de jardins et la maquette 3D sont des images de synthèse, présentées pour illustrer nos services. Elles ne montrent pas nos chantiers.</p><p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Contact : <a href="https://support.github.com" target="_blank" rel="noopener">support.github.com</a>.</p>
@@ -587,10 +594,12 @@ document.addEventListener("click",e=>{
 $("menu").addEventListener("click",()=>{const o=$("nav").classList.toggle("open");$("menu").setAttribute("aria-expanded",String(o))});
 write();
 /* Arrivée depuis une page métier (#devis-haies…) ou vers les mentions légales : on coche le besoin et on descend au bon endroit */
-const ARRIVEES={"#devis-debroussaillage":"needs0","#devis-haies":"needs1","#devis-arbres":null,"#devis-entretien":"pace1","#devis":null};
-if(location.hash in ARRIVEES||location.hash==="#mentions"){
+const ARRIVEES={"#devis-debroussaillage":"needs0","#devis-haies":"needs1","#devis-arbres":null,"#devis-entretien":"pace1","#devis-palmiers":"needs4","#devis-desherbage":"needs5","#devis":null};
+const VILLES={"#devis-cayenne":"Cayenne","#devis-remire-montjoly":"Rémire-Montjoly","#devis-matoury":"Matoury","#devis-kourou":"Kourou"};
+if(location.hash in ARRIVEES||location.hash in VILLES||location.hash==="#mentions"){
   const h=location.hash,b=ARRIVEES[h],but=h==="#mentions"?$("mentions"):$("devis");
   if(b){$(b).checked=true;keep()}
+  if(VILLES[h]){$("town").value=VILLES[h];keep()}
   if(h==="#mentions")but.open=true;
   const aller=()=>but.scrollIntoView({behavior:"instant",block:"start"});
   let bouge=false;for(const t of["wheel","touchstart","keydown"])addEventListener(t,()=>bouge=true,{once:true,passive:true});
